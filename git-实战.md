@@ -1,0 +1,34 @@
+## git
+
++ #### git push
+
+  1. git add . //把所有新增文件增加到
+  2. git commit -m ''miaoshu"
+  3. git push
+
++ #### git tag
+
+  1. git tag // 查看tag 
+  2. git tag -a pre-release.180125.05 -m "test"  // -a 名称 -m 描述
+  3. git tag
+  4. git push origin pre-release.180125.05
+
++ #### git branch
+
+  1. git branch
+  2. git branch -r 查看远程分支
+  3. git checkout -b pre-release orgin/pre-release // 创建并切换分支
+  4. Checkout master //切换到本地已有分支
+
++ #### git merge
+
+  1. git checkout master
+  2. git merge --no-ff pre-release //把 pre-release 的修改合并到master
+
++ #### git status
+
++ #### git cherry-pick
++ #### other
+  1. git remote -v 查看远程仓库地址
+  2. git log -p 显示详情
+
