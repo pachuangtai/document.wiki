@@ -1,4 +1,4 @@
-```
+
 --------------------
 ## mtool
 + ### mtool 导出
@@ -22,9 +22,7 @@ D:\achilles\configs\protobuf\protobuf
 ## exporter
 
 将表格的数据类型抽取为pojo类型 在achilles/configs/exportor/conf中有excelexporter的jar包,使用命令如
----
 java -jar ExporterExcel-0.0.1-SNAPSHOT-jar-with-dependencies.jar ./../../excel ./../pojo/ ./../dataconfig/
----
 java -jar ExporterExcel-0.0.1-SNAPSHOT-jar-with-dependencies.jar ./../../excel(excel路径) ./../pojo/(目标文件夹路径) ./../dataconfig/(目标文件夹路径)
 
 --------------------------
@@ -33,6 +31,7 @@ java -jar ExporterExcel-0.0.1-SNAPSHOT-jar-with-dependencies.jar ./../../excel(e
 * 动态链接库在 unix 下，习惯以 .so 为文件名结尾（通常还以 lib 开头）。而 Windows 下是以 .DLL 为文件后缀。
 * ios这些 lib 都是dylib格式（如 windows 中的 dll ）
 -------------------
+```
 use admin   
 db.createUser(   
    {   
