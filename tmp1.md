@@ -1,4 +1,42 @@
 ```
+--------------------
+## mtool
++ ### mtool 导出
+    - mtl cfg -ot json
+    - mtl cfg -ot lua
+    
++ ### mtool 稳定版本
+    - 29f572bd15408749cbf51feb56bb23b58bd6dede
+-------------------
+## protocol
+命令：protoc --java_out=D:\test  PersonMsg.proto
+
+D:\test 是输出路径 
+
+进入PersonMsg.proto当前路径执行 protoc --java_out=D:\test  PersonMsg.proto Java文件会输出到D:\test
+
+-----------
+### achilles
+生成后路径
+D:\achilles\configs\protobuf\server\
+
+生成前路径
+D:\achilles\configs\protobuf\protobuf
+-----------
+## exporter
+
+将表格的数据类型抽取为pojo类型 在achilles/configs/exportor/conf中有excelexporter的jar包,使用命令如
+---
+java -jar ExporterExcel-0.0.1-SNAPSHOT-jar-with-dependencies.jar ./../../excel ./../pojo/ ./../dataconfig/
+---
+java -jar ExporterExcel-0.0.1-SNAPSHOT-jar-with-dependencies.jar ./../../excel(excel路径) ./../pojo/(目标文件夹路径) ./../dataconfig/(目标文件夹路径)
+
+--------------------------
+### 动态链接库
+
+* 动态链接库在 unix 下，习惯以 .so 为文件名结尾（通常还以 lib 开头）。而 Windows 下是以 .DLL 为文件后缀。
+* ios这些 lib 都是dylib格式（如 windows 中的 dll ）
+-------------------
 use admin   
 db.createUser(   
    {   
@@ -12,13 +50,6 @@ db.createUser(
 ## maven 跳过测试
 + mvn package -Dmaven.test.skip=true 
 + -DskipTests
-
----------------------------------------------
-studio_output_file
----------------------------------------------
-任务装备锻造加的是装备强化
-锻造（task）=精炼（code）=强化（ui）----点强化按钮发精炼协议
-强化（task）=强化（code）=锻造(ui) ----点锻造按钮发强化协议
 --------------------------------------------------
 作业形式任务（服务器不需要触发）缺陷 1 由于任务完成与否是客户端判断的 所以不能实时提示任务完成状态 只有在打开界面时候才能显示任务是否完成
 2. 只能完成简单类型任务 例如计次 前置后置都无法实现
