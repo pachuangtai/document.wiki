@@ -1,4 +1,10 @@
 Welcome to the document wiki!
+* ### tmp
+  *  [tmp1](https://github.com/pachuangtai/document/wiki/tmp1)
+  *  [tmp2](https://github.com/pachuangtai/document/wiki/tmp2)
+  *  [tmp3](https://github.com/pachuangtai/document/wiki/tmp3)
+
+
 * ### git
   *  [git 学习文档](https://github.com/pachuangtai/document/wiki/git-%E5%AD%A6%E4%B9%A0%E6%96%87%E6%A1%A3)
   *  [git 实战](https://github.com/pachuangtai/document/wiki/git-%E5%AE%9E%E6%88%98)
