@@ -9,7 +9,11 @@ db.createUser(
    }   
 )
 ------------------------------------------------
-mvn package -Dmaven.test.skip=true Asdf1234
+## maven 跳过测试
++ mvn package -Dmaven.test.skip=true 
++ -DskipTests
+
+Asdf1234
 
 studio_output_file
 -----------------------------------------------------
