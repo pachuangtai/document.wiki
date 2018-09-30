@@ -31,4 +31,5 @@
 + #### other
   1. git remote -v 查看远程仓库地址
   2. git log -p 显示详情
+  3. git push origin :pre-release 删除远程分支 
 
