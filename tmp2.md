@@ -4,19 +4,11 @@ studio_output_file
 Ucenter密码：  qVx0gwdr Xxoo12021 Asdf1234
 ssh liuchunyang@board.playcrab-inc.com
 root/bo2WxV8MenjR
------------------------------------------jenkins
-username ：landon   
-password ：170607
 -------------------------------------------------
-scp spurs-protocol-0.0.1-SNAPSHOT.jar playcrab@172.16.42.40:/data/home/user00/playcrab/achilles/backend/spurs-1/lib
-scp spurs-0.0.1-SNAPSHOT.jar playcrab@172.16.42.40:/data/home/user00/playcrab/achilles/backend/spurs-1/lib
---------------------------------------------------
 Linux在启动一个进程时，系统会在/proc下创建一个以PID命名的文件夹，在该文件夹下会有我们的进程的信息，其中包括一个名为exe的文件即记录了绝对路径，通过ll或ls –l命令即可查看。
 ll /proc/PID
 ------------------------------------------------------------------------
 mvn clean install -Dmaven.test.skip
----------------------------------------------------------
-22008 升品测试
 --------------------------------------------------------------------------------------打包顺序
 revenant 最后
 common 倒数第二
