@@ -36,8 +36,11 @@ mongo删表：db.players.remove({})
 use achilles
 db.dropDatabase()
 -------------------
-+ linux 系统日志位置
-    + /var/log/messages
+linux 系统日志位置:/var/log/messages
+-------------------------------
+打包顺序
+revenant 最后
+common 倒数第二
 ```
 --------------------
 ```
@@ -79,9 +82,5 @@ db.createUser(
 ------------------------------------------------------------------
 Linux在启动一个进程时，系统会在/proc下创建一个以PID命名的文件夹，在该文件夹下会有我们的进程的信息，其中包括一个名为exe的文件即记录了绝对路径，通过ll或ls –l命令即可查看。
 ll /proc/PID
--------------------------------
-打包顺序
-revenant 最后
-common 倒数第二
 ```
 
