@@ -80,5 +80,7 @@ mongo删表：db.players.remove({})
 use achilles
 db.dropDatabase()
 -------------------
++ linux 系统日志位置
+    + /var/log/messages
 ```
 
