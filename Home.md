@@ -1,7 +1,6 @@
 Welcome to the document wiki!
 * ### tmp
   *  [tmp1](https://github.com/pachuangtai/document/wiki/tmp1)
-  *  [tmp2](https://github.com/pachuangtai/document/wiki/tmp2)
   *  [tmp3](https://github.com/pachuangtai/document/wiki/tmp3)
 
 
