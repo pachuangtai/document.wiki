@@ -40,7 +40,7 @@ Welcome to the document wiki!
   *  [python 时间转换](https://github.com/pachuangtai/document/wiki/python-%E6%97%B6%E9%97%B4%E8%BD%AC%E6%8D%A2)
 
 
-* ### mac
+* ### Shortcut key
   *  [mac-快捷键](https://github.com/pachuangtai/document/wiki/mac-%E5%BF%AB%E6%8D%B7%E9%94%AE)
 
 
