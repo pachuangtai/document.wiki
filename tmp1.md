@@ -15,6 +15,30 @@ scp spurs-0.0.1-SNAPSHOT.jar playcrab@172.16.42.40:/data/home/user00/playcrab/ac
 /data/home/user00/playcrab/usr/bin/redis/redis-cli -h localhost   -p 41000 -a redis_password 
 /data/home/user00/playcrab/usr/mongodb-3.2.0/bin/mongo --host localhost --port 31000 -u 'siteRootAdmin' -p 'mongodb_password' --authenticationDatabase admin
 ```
+```
+------------------------------------------------
+## maven 跳过测试
++ mvn package -Dmaven.test.skip=true 
++ -DskipTests
+----------------------------------------------
+ll /proc/3333 | grep cwd
+---------------------------------------------------------php
+php-fpm -c /usr/local/etc/php/7.1/php.ini -y /usr/local/etc/php/7.1/php-fpm.conf
+nginx phpstorm php-fpm 
+phpstorm  Shift shift 搜索
+---------------------------------------------------------php
+show dbs
+use achilessssd
+show collections 
+mongo删表：db.players.remove({})
+
+删库
+use achilles
+db.dropDatabase()
+-------------------
++ linux 系统日志位置
+    + /var/log/messages
+```
 --------------------
 ```
 ## mtool 导出
@@ -59,30 +83,5 @@ ll /proc/PID
 打包顺序
 revenant 最后
 common 倒数第二
-```
-
-```
-------------------------------------------------
-## maven 跳过测试
-+ mvn package -Dmaven.test.skip=true 
-+ -DskipTests
-----------------------------------------------
-ll /proc/3333 | grep cwd
----------------------------------------------------------php
-php-fpm -c /usr/local/etc/php/7.1/php.ini -y /usr/local/etc/php/7.1/php-fpm.conf
-nginx phpstorm php-fpm 
-phpstorm  Shift shift 搜索
----------------------------------------------------------php
-show dbs
-use achilessssd
-show collections 
-mongo删表：db.players.remove({})
-
-删库
-use achilles
-db.dropDatabase()
--------------------
-+ linux 系统日志位置
-    + /var/log/messages
 ```
 
