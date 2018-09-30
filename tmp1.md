@@ -13,10 +13,10 @@ D:\test 是输出路径
 
 -----------
 ### achilles
-生成后路径
+- 生成后路径
 D:\achilles\configs\protobuf\server\
 
-生成前路径
+- 生成前路径
 D:\achilles\configs\protobuf\protobuf
 -----------
 ## exporter
