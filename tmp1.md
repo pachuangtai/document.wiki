@@ -9,14 +9,6 @@
 D:\test 是输出路径 
 
 进入PersonMsg.proto当前路径执行 protoc --java_out=D:\test  PersonMsg.proto Java文件会输出到D:\test
-
------------
-### achilles
-- 生成后路径
-D:\achilles\configs\protobuf\server\
-
-- 生成前路径
-D:\achilles\configs\protobuf\protobuf
 -----------
 ## exporter
 
