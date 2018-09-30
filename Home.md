@@ -42,6 +42,7 @@ Welcome to the document wiki!
 
 * ### Shortcut key
   *  [mac-快捷键](https://github.com/pachuangtai/document/wiki/mac-%E5%BF%AB%E6%8D%B7%E9%94%AE)
+  *  [linux终端-快捷键](https://github.com/pachuangtai/document/wiki/linux-%E7%BB%88%E7%AB%AF%E5%BF%AB%E6%8D%B7%E9%94%AE)
 
 
 * ### java
