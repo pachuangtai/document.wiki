@@ -29,21 +29,24 @@ ll /proc/PID
 -----------------------------------------------------------
  2 前置后置成就仅用于显示 不影响服务器初始化
 ----------------------------------------------
-mvn clean install -Dmaven.test.skip
-----------------------------
 ll /proc/3333 | grep cwd
 -------------------------------
 打包顺序
 revenant 最后
 common 倒数第二
----------------------------
-Makefile
-CI 持续集成工具
---------
+---------------------------------------------------------php
 php-fpm -c /usr/local/etc/php/7.1/php.ini -y /usr/local/etc/php/7.1/php-fpm.conf
 nginx phpstorm php-fpm 
---------------------
-mongo删表
-db.players.remove({})
+phpstorm  Shift shift 搜索
+---------------------------------------------------------php
+show dbs
+use achilessssd
+show collections 
+mongo删表：db.players.remove({})
+
+删库
+use achilles
+db.dropDatabase()
+-------------------
 ```
 
