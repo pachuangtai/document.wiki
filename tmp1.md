@@ -21,8 +21,6 @@ jenkins
 Asdf1234
 
 studio_output_file
------------------------------------------------------
-29f572bd15408749cbf51feb56bb23b58bd6dede
 ---------------------------------------------
 任务装备锻造加的是装备强化
 锻造（task）=精炼（code）=强化（ui）----点强化按钮发精炼协议
@@ -30,7 +28,6 @@ studio_output_file
 --------------------------------------------------
 作业形式任务（服务器不需要触发）缺陷 1 由于任务完成与否是客户端判断的 所以不能实时提示任务完成状态 只有在打开界面时候才能显示任务是否完成
 2. 只能完成简单类型任务 例如计次 前置后置都无法实现
-
 ------------------------------------------------------------------
 Ucenter密码：  qVx0gwdr Xxoo12021 Asdf1234
 
@@ -42,14 +39,6 @@ root/bo2WxV8MenjR
 
 scp spurs-protocol-0.0.1-SNAPSHOT.jar playcrab@172.16.42.40:/data/home/user00/playcrab/achilles/backend/spurs-1/lib
 scp spurs-0.0.1-SNAPSHOT.jar playcrab@172.16.42.40:/data/home/user00/playcrab/achilles/backend/spurs-1/lib
-
-
---策划服务器
-scp spurs-protocol-0.0.1-SNAPSHOT.jar playcrab@172.16.42.40:/data/home/user00/playcrab/achilles/backend/spurs-product/lib
-scp spurs-0.0.1-SNAPSHOT.jar playcrab@172.16.42.40:/data/home/user00/playcrab/achilles/backend/spurs-product/lib
-
-sh shutdown.sh
-
 ----------------------------------
 Linux在启动一个进程时，系统会在/proc下创建一个以PID命名的文件夹，在该文件夹下会有我们的进程的信息，其中包括一个名为exe的文件即记录了绝对路径，通过ll或ls –l命令即可查看。
 
@@ -65,13 +54,6 @@ ll /proc/3333 | grep cwd
 -------------------------------
 /data/home/user00/playcrab/usr/bin/redis/redis-cli -p 41000 -a 'redis_password'
 ----------------------
-22008 升品测试
-
----------------------------------------
------------------
-guide close
-
-----------------
 打包顺序
 revenant 最后
 common 倒数第二
@@ -84,10 +66,6 @@ common 倒数第二
 200 mongo redis
 /data/home/user00/playcrab/usr/bin/redis/redis-cli -h localhost   -p 41000 -a redis_password 
 /data/home/user00/playcrab/usr/mongodb-3.2.0/bin/mongo --host localhost --port 31000 -u 'siteRootAdmin' -p 'mongodb_password' --authenticationDatabase admin
----------
-
-------------------------------
-/data/home/user00/playcrab/achilles/version/backend/pre-release.180130.01
 ------------------------------
 reload log:
 /home/playcrab/log/reload
