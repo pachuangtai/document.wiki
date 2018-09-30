@@ -41,25 +41,14 @@ ll /proc/3333 | grep cwd
 revenant 最后
 common 倒数第二
 ---------------------------
-------------------------------
-reload log:
-/home/playcrab/log/reload
-/home/playcrab/log/backend
-/home/playcrab/log/datacenter
----------------------------
 lsof -i:80
 ----------------------
-grep NullPointerException std.2018-02-03.log  -C 15 --color=auto
--------
 Makefile
 CI 持续集成工具
 --------
-
 php-fpm -c /usr/local/etc/php/7.1/php.ini -y /usr/local/etc/php/7.1/php-fpm.conf
 
 nginx phpstorm php-fpm 
-
-Shift shift sou suo
 --------------------
 mongo删表
 db.players.remove({})
