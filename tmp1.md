@@ -16,14 +16,15 @@ scp spurs-0.0.1-SNAPSHOT.jar playcrab@172.16.42.40:/data/home/user00/playcrab/ac
 /data/home/user00/playcrab/usr/mongodb-3.2.0/bin/mongo --host localhost --port 31000 -u 'siteRootAdmin' -p 'mongodb_password' --authenticationDatabase admin
 ```
 --------------------
+```
 ## mtool 导出
-  - mtl cfg -ot json
-  - mtl cfg -ot lua
+  mtl cfg -ot json
+  mtl cfg -ot lua
 -------------------
 ## protocol
-  - 命令：protoc --java_out=D:\test  PersonMsg.proto
-    + D:\test 是输出路径 
-    + 进入PersonMsg.proto当前路径执行 protoc --java_out=D:\test  PersonMsg.proto Java文件会输出到D:\test
+  命令：protoc --java_out=D:\test  PersonMsg.proto
+  D:\test 是输出路径 
+  进入PersonMsg.proto当前路径执行 protoc --java_out=D:\test  PersonMsg.proto Java文件会输出到D:\test
 -----------
 ## exporter
 
@@ -34,8 +35,10 @@ java -jar ExporterExcel-0.0.1-SNAPSHOT-jar-with-dependencies.jar ./../../excel(e
 --------------------------
 ### 动态链接库
 
-* 动态链接库在 unix 下，习惯以 .so 为文件名结尾（通常还以 lib 开头）。而 Windows 下是以 .DLL 为文件后缀。
-* ios这些 lib 都是dylib格式（如 windows 中的 dll ）
+动态链接库在 unix 下，习惯以 .so 为文件名结尾（通常还以 lib 开头）。而 Windows 下是以 .DLL 为文件后缀。
+ios这些 lib 都是dylib格式（如 windows 中的 dll ）
+```
+
 -------------------
 ```
 use admin   
