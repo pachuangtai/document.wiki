@@ -42,5 +42,4 @@ Welcome to the document wiki!
 
 
 * ### mac
-  *  [mac-快捷键1](https://github.com/pachuangtai/document/wiki/mac-%E5%BF%AB%E6%8D%B7%E9%94%AE)
-  *  ![mac-快捷键2](https://github.com/pachuangtai/document/blob/master/resource/mac%E5%BF%AB%E6%8D%B7%E9%94%AE.jpg)
+  *  [mac-快捷键](https://github.com/pachuangtai/document/wiki/mac-%E5%BF%AB%E6%8D%B7%E9%94%AE)
