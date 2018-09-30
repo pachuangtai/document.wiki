@@ -1,7 +1,6 @@
 
 --------------------
-## mtool
-+ mtool 导出
+## mtool 导出
     - mtl cfg -ot json
     - mtl cfg -ot lua
 -------------------
