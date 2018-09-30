@@ -43,3 +43,7 @@ Welcome to the document wiki!
 
 * ### mac
   *  [mac-快捷键](https://github.com/pachuangtai/document/wiki/mac-%E5%BF%AB%E6%8D%B7%E9%94%AE)
+
+
+* ### java
+  *  [java library path](https://github.com/pachuangtai/document/wiki/java library path)
