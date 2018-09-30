@@ -13,6 +13,11 @@ db.createUser(
 + mvn package -Dmaven.test.skip=true 
 + -DskipTests
 
+---------------------------------------------
+jenkins
+- username ：landon 
+- password ：170607
+
 Asdf1234
 
 studio_output_file
