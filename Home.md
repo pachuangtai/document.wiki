@@ -46,4 +46,4 @@ Welcome to the document wiki!
 
 
 * ### java
-  *  [java library path](https://github.com/pachuangtai/document/wiki/java library path)
+  *  [java-library-path](https://github.com/pachuangtai/document/wiki/java-library-path)
