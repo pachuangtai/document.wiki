@@ -33,4 +33,9 @@ Welcome to the document wiki!
   *  [查询 java 堆栈](https://github.com/pachuangtai/document/wiki/%E6%9F%A5%E8%AF%A2-java-%E5%A0%86%E6%A0%88)
 
 
+* ### php
+  *  [nginx php fpm 重启](https://github.com/pachuangtai/document/wiki/nginx-php-fpm-%E9%87%8D%E5%90%AF)
+
+
+
 
