@@ -4,13 +4,9 @@
 + ### mtool 导出
     - mtl cfg -ot json
     - mtl cfg -ot lua
-    
-+ ### mtool 稳定版本
-    - 29f572bd15408749cbf51feb56bb23b58bd6dede
 -------------------
 ## protocol
 命令：protoc --java_out=D:\test  PersonMsg.proto
-
 D:\test 是输出路径 
 
 进入PersonMsg.proto当前路径执行 protoc --java_out=D:\test  PersonMsg.proto Java文件会输出到D:\test
