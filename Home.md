@@ -27,6 +27,8 @@ Welcome to the document wiki!
   *  [xargs](https://github.com/pachuangtai/document/wiki/xargs)
   *  [管道](https://github.com/pachuangtai/document/wiki/%E7%AE%A1%E9%81%93)
   *  [kill](https://github.com/pachuangtai/document/wiki/kill)
+  *  [ls](https://github.com/pachuangtai/document/wiki/ls)
+
 
 
 * ### application
