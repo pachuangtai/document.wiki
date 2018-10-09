@@ -1,0 +1,1 @@
+ ./redis-cli -h 120.92.58.142 -p 6379-a hqhl   // 进入redis客户端
