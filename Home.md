@@ -53,3 +53,4 @@ Welcome to the document wiki!
 
 * ### mongo + redis
   *  [mongo](https://github.com/pachuangtai/document/wiki/mongo)
+  *  [redis](https://github.com/pachuangtai/document/wiki/redis)
