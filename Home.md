@@ -29,6 +29,7 @@ Welcome to the document wiki!
   *  [kill](https://github.com/pachuangtai/document/wiki/kill)
   *  [ls](https://github.com/pachuangtai/document/wiki/ls)
   *  [rm](https://github.com/pachuangtai/document/wiki/rm)
+  *  [which](https://github.com/pachuangtai/document/wiki/which)
 
 
 
