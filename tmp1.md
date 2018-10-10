@@ -2,6 +2,7 @@
 jenkins:landon 170607
 Ucenter密码：  qVx0gwdr Xxoo12021 Asdf1234
 200: root/bo2WxV8MenjR
+grafana :achilles/upR2ALf3M
 
 scp spurs-protocol-0.0.1-SNAPSHOT.jar playcrab@172.16.42.40:/data/home/user00/playcrab/achilles/backend/spurs-1/lib
 scp spurs-0.0.1-SNAPSHOT.jar playcrab@172.16.42.40:/data/home/user00/playcrab/achilles/backend/spurs-1/lib
