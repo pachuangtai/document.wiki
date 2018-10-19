@@ -1,1 +1,1 @@
-#### phpstorm mac 全文检索 :command+ shift+ f 
+phpstorm mac 全文检索 :command+ shift+ f 
