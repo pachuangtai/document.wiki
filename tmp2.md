@@ -5,7 +5,7 @@
 
 grep -r "\"uid\":\"38\"" ./ --color=auto
 
-
+mandelbrot set
 ```
 # -*- coding: utf-8 -*-  
 # http://blog.csdn.net/oldjwu/  
