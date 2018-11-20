@@ -5,12 +5,21 @@ Ucenter密码：  qVx0gwdr Xxoo12021 Asdf1234
 grafana :achilles/upR2ALf3M
 
 Host walle1
-  HostName worker1.achilles.playcrab-inc.com
-  User playcrab
+    HostName worker1.achilles.playcrab-inc.com
+    User playcrab
+
 Host walle2
-        HostName worker2.achilles.playcrab-inc.com
-        User playcrab
-密码:airmud
+    HostName worker2.achilles.playcrab-inc.com
+    User playcrab
+    密码:airmud
+
+在线人数: 
+    http://sur.playcrab.com/
+    achilles/upR2ALf3M
+系统监控: 
+    http://newzabbix.playcrab.com:3000
+    achilles/achilles
+
 
 scp spurs-protocol-0.0.1-SNAPSHOT.jar playcrab@172.16.42.40:/data/home/user00/playcrab/achilles/backend/spurs-1/lib
 scp spurs-0.0.1-SNAPSHOT.jar playcrab@172.16.42.40:/data/home/user00/playcrab/achilles/backend/spurs-1/lib
@@ -29,6 +38,7 @@ scp spurs-0.0.1-SNAPSHOT.jar playcrab@172.16.42.40:/data/home/user00/playcrab/ac
 ## maven 跳过测试
 + mvn package -Dmaven.test.skip=true 
 + -DskipTests
++ mvn clean install -Dmaven.test.skip
 ----------------------------------------------
 ll /proc/3333 | grep cwd
 ---------------------------------------------------------php
