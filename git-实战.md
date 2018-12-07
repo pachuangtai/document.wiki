@@ -32,4 +32,8 @@
   1. git remote -v 查看远程仓库地址
   2. git log -p 显示详情
   3. git push origin :pre-release 删除远程分支 
++ #### git cherry-pick
+  1. git checkout old_branch // 把其他分支的38361a68(commit id)合并到old_branch
+  2. git cherry-pick 38361a68 
+
 
