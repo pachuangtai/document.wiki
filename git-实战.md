@@ -36,4 +36,8 @@
   1. git checkout old_branch // 把其他分支的38361a68(commit id)合并到old_branch
   2. git cherry-pick 38361a68 
 
++ #### git reset
+ 1. git reset --soft HEAD~1
+ 2. git reset --soft HEAD^
+
 
