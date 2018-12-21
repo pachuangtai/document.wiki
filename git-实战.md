@@ -37,7 +37,8 @@
   2. git cherry-pick 38361a68 
 
 + #### git reset
- 1. git reset --soft HEAD~1
- 2. git reset --soft HEAD^
+ 1. git reset --hard 233(版本号，版本号可以只写前几位) 回退到指定版本
+ 2. git reset --hard HEAD^ 回退上一版本
+ 3. git reset --soft HEAD~1 撤销1次提交操作 不删除本地代码
 
 
