@@ -34,7 +34,7 @@ Welcome to the document wiki!
 
 * ### php
   *  [nginx php fpm 重启](https://github.com/pachuangtai/document/wiki/nginx-php-fpm-%E9%87%8D%E5%90%AF)
-  *  [nginx 常用命令](https://github.com/pachuangtai/document/wiki/%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4)
+  *  [nginx 常用命令](https://github.com/pachuangtai/document/wiki/nginx-%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4)
 
 
 * ### python
