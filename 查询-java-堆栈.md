@@ -11,8 +11,8 @@
   9. jstack pid | grep nid -A 10 // -A 向下10行  jstack 22519 | grep 0x5823 -A 5
 
 ---------------------
-190108 
-free -g //memory
-jstat -gcutil 12332
-jstat -gc 123333
-jps -v //虚拟机参数
++ #### 190108 
+    1. free -g //memory
+    2. jstat -gcutil 12332
+    3. jstat -gc 123333
+    4. jps -v //虚拟机参数
