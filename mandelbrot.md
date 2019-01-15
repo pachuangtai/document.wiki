@@ -1,3 +1,4 @@
+```
 import numpy as np
 import matplotlib.pyplot as plt
 
@@ -55,3 +56,4 @@ def onclick(event):
 fig.canvas.mpl_connect('button_press_event', onclick)
 plt.tight_layout()
 plt.show()
+```
