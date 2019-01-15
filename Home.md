@@ -58,3 +58,4 @@ Welcome to the document wiki!
 
 * ### note
   * [note](https://github.com/pachuangtai/document/wiki/note)
+  * [mandelbrot](https://github.com/pachuangtai/document/wiki/mandelbrot)
