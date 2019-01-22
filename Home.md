@@ -25,6 +25,8 @@ Welcome to the document wiki!
   *  [ls](https://github.com/pachuangtai/document/wiki/ls)
   *  [rm](https://github.com/pachuangtai/document/wiki/rm)
   *  [which](https://github.com/pachuangtai/document/wiki/which)
+  *  [which](https://github.com/pachuangtai/document/wiki/lsof)
+  *  [which](https://github.com/pachuangtai/document/wiki/fuser)
 
 
 
